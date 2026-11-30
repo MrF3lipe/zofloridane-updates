@@ -3,12 +3,12 @@
   "app": "com.zofloridane.zofloridane",
   "variants": {
     "universal": {
-      "version": "3.0.11",
-      "versionCode": 93,
+      "version": "3.0.12",
+      "versionCode": 94,
       "apk": {
-        "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.11-93/universal-93.apk",
-        "sha256": "62386b040f492efac9869068f92b956a9680b9f4d8b6b8bb33061778f5f47485",
-        "size": 80331803
+        "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.12-94/universal-94.apk",
+        "sha256": "09db4ece42d3a2494fce38259f55568f63d0efbee854c083adcd7b83f4428b23",
+        "size": 80345371
       },
       "patches": []
     }
