@@ -23,7 +23,7 @@ No hay código de la app ni del plugin aquí. El script que arma el manifiesto y
 1. Compila el APK de release en la box, desde `zofloridane_app` (con la clave de release).
 2. Genera los parches con `tools/make_update.py` de ese repo.
 3. Crea el release Latest con tag `v<versión>-<code>` y sube APK + parches.
-4. Actualiza `version.json` en `main` (url, sha256, size, `fromVersionCode` / `fromSha256` de cada parche).
+4. Actualiza `version.json` en `main` (url, sha256, size, `fromVersionCode` / `fromSha256` de cada parche). Si la versión es obligatoria, el archivo lleva `"obligatoria": true` (ver README).
 5. Copia el APK a `https://zofloridane.com/app/descargar/` (nombre tipo `zofloridane-v3.0.9.3.apk`).
 6. Comprueba sha256, el manifiesto y la descarga.
 
