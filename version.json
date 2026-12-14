@@ -3,27 +3,27 @@
   "app": "com.zofloridane.zofloridane",
   "variants": {
     "universal": {
-      "version": "3.0.16",
-      "versionCode": 98,
+      "version": "3.0.17",
+      "versionCode": 99,
       "apk": {
-        "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.16-98/universal-98.apk",
-        "sha256": "bf6a099a2113d5b96f5601fd1500b63fe59dc79d7998ae592e07a49734152ebb",
-        "size": 80462979
+        "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.17-99/universal-99.apk",
+        "sha256": "18d16498c56f3e279071998f1b6fbbe7be780a45f68abfa327a82eb6a028c026",
+        "size": 81151127
       },
       "patches": [
         {
-          "fromVersionCode": 97,
-          "fromSha256": "872062fe72ae181227f371c8ae441b5700cbea7dc31c406d6ac29e51d4b9faec",
-          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.16-98/universal-97-98.bsdiff",
-          "sha256": "553773e1d3f553f517203803b823e55847cdc42fa5ab954d63ede2503216414b",
-          "size": 4976902
+          "fromVersionCode": 98,
+          "fromSha256": "bf6a099a2113d5b96f5601fd1500b63fe59dc79d7998ae592e07a49734152ebb",
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.17-99/universal-98-99.bsdiff",
+          "sha256": "ca34efa798da305302c9396be5411734fe46e1f9da37f7b42b6a8b383ed32d36",
+          "size": 7537482
         },
         {
-          "fromVersionCode": 95,
-          "fromSha256": "b7efce536e154c1aa8d0174b0961729be5020f78b9c1cb9e81dfe0495f166568",
-          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.16-98/universal-95-98.bsdiff",
-          "sha256": "3596420b20e29a5f91e60d40d3075d431c48a20409fad99404a6684ff5bc59fa",
-          "size": 7926286
+          "fromVersionCode": 97,
+          "fromSha256": "872062fe72ae181227f371c8ae441b5700cbea7dc31c406d6ac29e51d4b9faec",
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.17-99/universal-97-99.bsdiff",
+          "sha256": "ff9c2bdcb5fc58e80a6e30feb7f2111535b5fc922037e770dfc958965239fd17",
+          "size": 7789521
         }
       ]
     }
