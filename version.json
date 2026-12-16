@@ -3,27 +3,27 @@
   "app": "com.zofloridane.zofloridane",
   "variants": {
     "universal": {
-      "version": "3.0.18",
-      "versionCode": 100,
+      "version": "3.0.19",
+      "versionCode": 101,
       "apk": {
-        "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.18-100/universal-100.apk",
-        "sha256": "82b14239cb43a7afda7ce988125cd85b6738257f343f88d71fecdc33750628a1",
-        "size": 81151127
+        "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.19-101/universal-101.apk",
+        "sha256": "a8982362a571f2a04bad80ee49046c0ee958c023a34f3dbe9efc44ebde89d291",
+        "size": 81148311
       },
       "patches": [
         {
-          "fromVersionCode": 99,
-          "fromSha256": "18d16498c56f3e279071998f1b6fbbe7be780a45f68abfa327a82eb6a028c026",
-          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.18-100/universal-99-100.bsdiff",
-          "sha256": "f7c865819251273491c4f847522e764257424c30bed14f405b1868b03823137b",
-          "size": 1619125
+          "fromVersionCode": 100,
+          "fromSha256": "82b14239cb43a7afda7ce988125cd85b6738257f343f88d71fecdc33750628a1",
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.19-101/universal-100-101.bsdiff",
+          "sha256": "81ab078e647f132b1241aa8e3c07e92df40777f344dd2102f2844d470cdbc7b4",
+          "size": 2293433
         },
         {
-          "fromVersionCode": 98,
-          "fromSha256": "bf6a099a2113d5b96f5601fd1500b63fe59dc79d7998ae592e07a49734152ebb",
-          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.18-100/universal-98-100.bsdiff",
-          "sha256": "932c973b04fe5da2d3b66558b2853c1258067669232c868143d57715feb9f9f8",
-          "size": 7544274
+          "fromVersionCode": 99,
+          "fromSha256": "18d16498c56f3e279071998f1b6fbbe7be780a45f68abfa327a82eb6a028c026",
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.19-101/universal-99-101.bsdiff",
+          "sha256": "dcf87b6b5013b9f697b04f9b8d8699c04ce112e625f4025fad5f9c1acfc3987a",
+          "size": 3149701
         }
       ]
     }
