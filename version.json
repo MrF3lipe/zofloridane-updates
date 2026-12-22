@@ -3,27 +3,27 @@
   "app": "com.zofloridane.zofloridane",
   "variants": {
     "universal": {
-      "version": "3.0.20",
-      "versionCode": 102,
+      "version": "3.0.21",
+      "versionCode": 103,
       "apk": {
-        "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.20-102/universal-102.apk",
-        "sha256": "d45a01746c85aa19bb1576bf675d64e2d986c0d8ae78d0f63ce8c2bd16e97eed",
+        "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.21-103/universal-103.apk",
+        "sha256": "7b5a9b1939eb64abede09f59414f9a1d263fbc51d55bda01ae7de7930386c5b6",
         "size": 81328531
       },
       "patches": [
         {
-          "fromVersionCode": 101,
-          "fromSha256": "a8982362a571f2a04bad80ee49046c0ee958c023a34f3dbe9efc44ebde89d291",
-          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.20-102/universal-101-102.bsdiff",
-          "sha256": "7112d69b7b71eddb854db6ea01ab75d09fa28d78cba441d08103fd5fba4429ea",
-          "size": 5219554
+          "fromVersionCode": 102,
+          "fromSha256": "d45a01746c85aa19bb1576bf675d64e2d986c0d8ae78d0f63ce8c2bd16e97eed",
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.21-103/universal-102-103.bsdiff",
+          "sha256": "63779ee39298a7abb45d75d48e8e7785fbcef7e5cbb338b2cbc4150e0a03d485",
+          "size": 1444042
         },
         {
-          "fromVersionCode": 100,
-          "fromSha256": "82b14239cb43a7afda7ce988125cd85b6738257f343f88d71fecdc33750628a1",
-          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.20-102/universal-100-102.bsdiff",
-          "sha256": "b696720b3daee760024f10b43b08ccb26029e7aa218af05caf92c3fb57cf2ce4",
-          "size": 6019454
+          "fromVersionCode": 101,
+          "fromSha256": "a8982362a571f2a04bad80ee49046c0ee958c023a34f3dbe9efc44ebde89d291",
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.21-103/universal-101-103.bsdiff",
+          "sha256": "37dae37f783346097b4d61695c4a4e4a7785b14f50eceb533571daf3e345d0d9",
+          "size": 5280382
         }
       ]
     }
