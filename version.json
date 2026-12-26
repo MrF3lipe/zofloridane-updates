@@ -3,27 +3,27 @@
   "app": "com.zofloridane.zofloridane",
   "variants": {
     "universal": {
-      "version": "3.0.28",
-      "versionCode": 110,
+      "version": "3.0.29",
+      "versionCode": 111,
       "apk": {
-        "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.28-110/universal-110.apk",
-        "sha256": "602922743b36d70f6afc57f28774f9663eef1d997f78539d0d2dcb6b6392ff03",
-        "size": 82863942
+        "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.29-111/universal-111.apk",
+        "sha256": "cf6d84a85e3ab09f27a31c38df122eb87ce8c1199ecc57ebede1651fd51240c9",
+        "size": 82880326
       },
       "patches": [
         {
-          "fromVersionCode": 109,
-          "fromSha256": "691e67996ff776eb7ff222c502688123b55451da0ec08b5fe7f454110ea600ab",
-          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.28-110/universal-109-110.bsdiff",
-          "sha256": "46317ae677c8828723de4d40a216abd5567d50bf655468beb786eee0a1ee41f3",
-          "size": 3477832
+          "fromVersionCode": 110,
+          "fromSha256": "602922743b36d70f6afc57f28774f9663eef1d997f78539d0d2dcb6b6392ff03",
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.29-111/universal-110-111.bsdiff",
+          "sha256": "3ca919f3143c2eb7e7e69edce9540a1dbaca857159e55376a5f7cfc12462b955",
+          "size": 4934163
         },
         {
-          "fromVersionCode": 108,
-          "fromSha256": "3c68bee6e4ab93354d99a64868d44b67e47e825c8937958ea01058932c705f25",
-          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.28-110/universal-108-110.bsdiff",
-          "sha256": "b141e8f183de8c1aa49428835d395f683d5ce03db38196e3e459307a36753deb",
-          "size": 3595413
+          "fromVersionCode": 109,
+          "fromSha256": "691e67996ff776eb7ff222c502688123b55451da0ec08b5fe7f454110ea600ab",
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.29-111/universal-109-111.bsdiff",
+          "sha256": "136ee826d776f62d6bdc4bc86028f890a08103457515cbe11f6309430a66cf16",
+          "size": 5356075
         }
       ]
     }
