@@ -3,76 +3,83 @@
   "app": "com.zofloridane.zofloridane",
   "variants": {
     "universal": {
-      "version": "3.0.37",
-      "versionCode": 119,
+      "version": "3.0.38",
+      "versionCode": 120,
       "apk": {
-        "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.37-119/universal-119.apk",
-        "sha256": "ecd050eb4cd636a6e720d3a39e599b179e0c10b60f12c4a9eba5c66918307827",
+        "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.38-120/universal-120.apk",
+        "sha256": "a8c9372c372d179d58fbe5e6177f43c45391d4c595a09aec92295f519a16d5da",
         "size": 83372062
       },
       "patches": [
         {
+          "fromVersionCode": 119,
+          "fromSha256": "ecd050eb4cd636a6e720d3a39e599b179e0c10b60f12c4a9eba5c66918307827",
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.38-120/universal-119-120.bsdiff",
+          "sha256": "0a613dd9a64946a399e0f0d1105f13fe13470ea0c84818ab1b03caa3ed78213b",
+          "size": 2497743
+        },
+        {
           "fromVersionCode": 118,
           "fromSha256": "0b714d5b0f2684d051fe0af40b1a907fc4f3a21ed758c76dd95d8b390df9a61d",
-          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.37-119/universal-118-119.bsdiff",
-          "sha256": "ac25a69e456b74eb6f34957ad6402479e186bd43c10b82f9aedba9c70e655726",
-          "size": 5921894
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.38-120/universal-118-120.bsdiff",
+          "sha256": "f8dc3f3d4f1ac698e18b155c195da179d920f7001163f49498ef2b86b64e7ca1",
+          "size": 5986898
         },
         {
           "fromVersionCode": 117,
           "fromSha256": "315295e89c227ac89200d4dc054c46aaedc7b461aa4b3eaac2daca06836b5702",
-          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.37-119/universal-117-119.bsdiff",
-          "sha256": "0b579c554be47710383b06cb9e33df5ac09811cd325349b278fb67cba69a20ee",
-          "size": 5984685
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.38-120/universal-117-120.bsdiff",
+          "sha256": "091ec3dcf886051f5e54faf8850e43524775ee2e464197c3642b937c1710b373",
+          "size": 6048987
         },
         {
           "fromVersionCode": 116,
           "fromSha256": "52d85749c59ee2d70a17632ff5c9ce2dc80649ffb1920a9853258d069c1a2d2d",
-          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.37-119/universal-116-119.bsdiff",
-          "sha256": "b07705ae11095ee576d37f6ab1181e30b748a9f59582a04fa6d2b036e0bc6378",
-          "size": 6406727
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.38-120/universal-116-120.bsdiff",
+          "sha256": "fa95833c87ecdf83ab616f02f56c11cddd2ccab5a98b90c921b5ab85df0fbc4b",
+          "size": 6443126
         },
         {
           "fromVersionCode": 115,
           "fromSha256": "6cb3a8ef7db254c4dcafa964b8a3b7da51544e3d4a0e4cab300f3ace58e93691",
-          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.37-119/universal-115-119.bsdiff",
-          "sha256": "73f5cf43a085b4cab7c6e98e6f047e5b7381975dc7f64d1effbe28922e509d63",
-          "size": 6560062
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.38-120/universal-115-120.bsdiff",
+          "sha256": "276023cc3e8a278cf8e311bad0ef1532e7b7dc79aa755b363f9b3cc04f520f03",
+          "size": 6592677
         },
         {
           "fromVersionCode": 114,
           "fromSha256": "43db9cd20c0f9a272577d9af97e1b806528aae1c4b99680368c5d5755b251932",
-          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.37-119/universal-114-119.bsdiff",
-          "sha256": "2f93738a30fc4fd73e639570471989cdb7725e0a4ddb0307d2bc3ec4f61c80fc",
-          "size": 7047559
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.38-120/universal-114-120.bsdiff",
+          "sha256": "20c08916f502452131b972282966973efb73b43cfec9b9b75741d904fb25e52e",
+          "size": 7077027
         },
         {
           "fromVersionCode": 113,
           "fromSha256": "3f161bac3241126f7385dc6e068944b3fcfa9cb9866b6da0ac7d85a2172f2e86",
-          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.37-119/universal-113-119.bsdiff",
-          "sha256": "0a2ef214cb4354081e7565fb5556a7d34af33a7b4288a3f604c1e00628d00135",
-          "size": 6731873
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.38-120/universal-113-120.bsdiff",
+          "sha256": "d477a2df2ebce0abc9a1fd812f8b6349dd32680561c8a030f4ff75435153ede8",
+          "size": 6766400
         },
         {
           "fromVersionCode": 112,
           "fromSha256": "89bca957aa926f794d62efcb100da52b9043e5fb4d62501cab2f2a0c90d0ad38",
-          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.37-119/universal-112-119.bsdiff",
-          "sha256": "99359bdcf5b4747630d214f4a8f57232d503f40e30ed285a5a3d2735ea4832c5",
-          "size": 6774866
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.38-120/universal-112-120.bsdiff",
+          "sha256": "0f186ac4aef3c841949658a94a9aa9c982f2bff1f4290e2096f0664d254baad9",
+          "size": 6795310
         },
         {
           "fromVersionCode": 111,
           "fromSha256": "6d29faaceaae59d9d53a9b413b13d6b26a60facfa7d88a6c409ce0a72556675d",
-          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.37-119/universal-111-119.bsdiff",
-          "sha256": "cc1683465da79ab71345afbe8b79e42906eadb256091a1af0df514b3839e0093",
-          "size": 6772637
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.38-120/universal-111-120.bsdiff",
+          "sha256": "f757de60caa337519d59e3c12446e72daebc122059e6794b7ae83237493637bb",
+          "size": 6795442
         },
         {
           "fromVersionCode": 111,
           "fromSha256": "cf6d84a85e3ab09f27a31c38df122eb87ce8c1199ecc57ebede1651fd51240c9",
-          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.37-119/universal-111-119-desde-cf6d84.bsdiff",
-          "sha256": "a79810a16ab658b9b3200606b6f294df3188170687c09bfeb07b5c74f7c60aa7",
-          "size": 7015517
+          "url": "https://github.com/MrF3lipe/zofloridane-updates/releases/download/v3.0.38-120/universal-111-120-desde-cf6d84.bsdiff",
+          "sha256": "5c4a4503678ec7660dbcec3e5c733fa36d8083cbdef0c7cf6c7429bdafd58fce",
+          "size": 7036238
         }
       ]
     }
